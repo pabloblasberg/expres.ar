@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>expres.ar · Estudio de comunicación</title>
+<meta name="description" content="expres.ar es un estudio de comunicación visual y textual para empresas, instituciones y emprendedores: prensa, identidad visual, ilustración, sitios web y redes. Más de 30 años de experiencia.">
+<meta name="claude:search" content="Sitio de un estudio de comunicación y diseño: portada con propuesta, servicios (comunicación, imagen, web, redes), trabajos con galería (mural, identidad visual, sitios web, piezas para redes), clientes, equipo y contacto por WhatsApp y mail. También llamado página web, landing, sitio institucional o web de agencia.">
+<meta property="og:title" content="expres.ar · Estudio de comunicación">
+<meta property="og:description" content="Comunicación visual, textual y humana. Encendemos ideas.">
+<meta property="og:image" content="https://www.expres.ar/img/mural-final-t.webp">
+<meta property="og:url" content="https://www.expres.ar/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.expres.ar/">
+<link rel="icon" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,500;100,600;125,700;125,800&display=swap" rel="stylesheet">
+<style>
+/* Brand: the logo's sky blue and signal red on deep navy and white. Wide Archivo for display, regular for text. */
+:root{color-scheme:light;--navy:#0c1726;--navy2:#13233a;--blue:#55a8f7;--red:#ff3300;--ink:#111a26;--mute:#5d6878;--rule:#e3e7ee;--bg:#fff;--soft:#f3f6fa}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:125%;letter-spacing:-.015em;text-wrap:balance}
+
+/* bar */
+.bar{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s,box-shadow .3s}
+.bar.solid{background:rgba(12,23,38,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{display:block;width:132px}
+.logo img{width:100%;height:auto}
+.logo small{display:block;color:#b9c6d8;font-size:11px;letter-spacing:.04em;margin-top:2px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-size:15px;font-weight:500}
+.nav a{text-decoration:none;color:#c9d4e3;transition:color .2s}
+.nav a:hover{color:#fff}
+.nav .pill{color:#fff;border:1.5px solid rgba(255,255,255,.7);padding:7px 16px;border-radius:99px}
+.nav .pill:hover{background:#fff;color:var(--navy)}
+@media (max-width:760px){.nav a.opt{display:none}}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,96px);align-items:center;min-height:min(100vh,820px);padding-top:110px;padding-bottom:72px}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:104px}}
+.eyebrow{font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#ff8c38;margin:0 0 18px}
+.hero .htx{container-type:inline-size}
+.hero h1{font-weight:800;font-size:clamp(30px,9cqw,84px);line-height:.95;margin:0}
+.hero h1 b{color:var(--blue);font-weight:800}
+.hero p.lead{max-width:52ch;margin:26px 0 0;font-size:clamp(17px,1.5vw,19px);color:#c9d4e3}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:99px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+.btn svg{width:18px;height:18px}
+.hfig{margin:0;position:relative}
+.hfig{aspect-ratio:4/5;border-radius:22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);background:#13233a;isolation:isolate}
+.hfig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:22px;opacity:0;transition:opacity 1.6s ease-in-out}
+.hfig img.on{opacity:1}
+.hcap{all:unset;cursor:pointer;position:absolute;left:16px;bottom:16px;z-index:2;background:rgba(12,23,38,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:8px 14px;border-radius:99px;font-size:13px;color:#dfe7f2;transition:opacity .5s,background .2s}
+.hcap:hover{background:rgba(12,23,38,.95);color:#fff}
+.hcap:focus-visible{outline:2px solid var(--red)}
+.hcap::after{content:" →";color:var(--blue)}
+.hfig::before{content:"";position:absolute;width:34%;aspect-ratio:1;border-radius:50%;background:var(--red);right:-6%;top:-7%;z-index:-1}
+@media (max-width:900px){.hfig{aspect-ratio:3/2}}
+
+/* sections */
+section{padding:clamp(64px,9vw,120px) 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 40px;margin-bottom:clamp(28px,4vw,48px)}
+h2{font-weight:800;font-size:clamp(32px,4.6vw,56px);line-height:1;margin:0}
+.head p{margin:0;max-width:46ch;color:var(--mute)}
+.dot{color:var(--red)}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:540px){.svc{grid-template-columns:1fr}}
+.card{background:var(--soft);border-radius:20px;padding:28px 26px 30px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(12,23,38,.45)}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:22px}
+.ico svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:22px;font-weight:700;margin:0 0 10px}
+.card p{margin:0;color:var(--mute);font-size:15.5px;line-height:1.55}
+
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+@media (max-width:640px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{all:unset;cursor:pointer;position:relative;display:block;aspect-ratio:1;border-radius:20px;overflow:hidden;background:#dde3ea;-webkit-tap-highlight-color:transparent}
+.tile:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(8,14,24,.82));color:#c9d4e3;font-size:13.5px;line-height:1.35;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
+.tile span b{display:block;color:#fff;font-size:16px;font-weight:600}
+.tile:hover span,.tile:focus-visible span{opacity:1;transform:none}
+@media (hover:none){.tile span{opacity:1;transform:none;padding-top:34px}}
+
+/* work */
+#trabajos{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,30px)}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+.work{all:unset;display:flex;flex-direction:column;justify-content:flex-start;text-align:left;cursor:pointer;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 1px 0 var(--rule);transition:transform .3s,box-shadow .3s;-webkit-tap-highlight-color:transparent}
+.work:hover{transform:translateY(-4px);box-shadow:0 30px 50px -30px rgba(12,23,38,.5)}
+.work:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.work .th{aspect-ratio:3/2;overflow:hidden;background:#dde3ea;position:relative}
+.work .th img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.work:hover .th img{transform:scale(1.05)}
+.work .n{position:absolute;right:12px;top:12px;background:rgba(12,23,38,.78);color:#fff;font-size:12px;padding:4px 10px;border-radius:99px}
+.work .tx{padding:18px 22px 22px;flex:1}
+.work .tag{font-size:12.5px;font-weight:600;color:var(--red);letter-spacing:.04em;text-transform:uppercase}
+.work h3{font-size:21px;font-weight:700;margin:6px 0 6px;line-height:1.2}
+.work p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
+
+.work.wide{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.work.wide .th{flex:0 0 60%;aspect-ratio:3/2}
+.work.wide .tx{display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,3vw,44px)}
+.work.wide h3{font-size:clamp(26px,2.6vw,36px)}
+.work .lead2{margin-top:14px;color:#3a4656;font-size:16px;line-height:1.55}
+.work .more{margin-top:18px;font-weight:600;color:var(--red);font-size:15px}
+@media (max-width:760px){.work.wide{flex-direction:column}.work.wide .th{flex:none;width:100%}}
+
+/* clients */
+.logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}
+.logos li{aspect-ratio:3/2;border:1px solid var(--rule);border-radius:16px;display:grid;place-items:center;padding:9% 11%;background:#fff;transition:border-color .3s,box-shadow .3s}
+.logos img{max-width:100%;height:auto;filter:grayscale(1) contrast(1.1);opacity:.7;transition:filter .35s,opacity .35s}
+.logos li:hover{border-color:#cfd7e2;box-shadow:0 16px 30px -24px rgba(12,23,38,.5)}
+.logos img.dk{filter:grayscale(1) brightness(.6) contrast(1.4)}
+.logos li:hover img{filter:none;opacity:1}
+@media (max-width:1000px){.logos{grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}.logos li{border-radius:10px;padding:10%}}
+@media (max-width:700px){.logos{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.logos li{padding:12% 14%}.logos img{filter:none;opacity:1}}
+
+.clients{display:flex;flex-wrap:wrap;gap:12px}
+.clients span{border:1px solid var(--rule);border-radius:99px;padding:10px 20px;font-weight:600;font-size:16px;color:#2a3646}
+
+/* team */
+#nosotros .cols{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,80px);align-items:start}
+@media (max-width:900px){#nosotros .cols{grid-template-columns:1fr}}
+#nosotros .txt p{margin:0 0 16px;color:#3a4656;max-width:56ch}
+.team{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:480px){.team{grid-template-columns:1fr}}
+.team li{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:16px;padding:14px 16px}
+.av{flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--blue);display:grid;place-items:center;font-weight:700;font-size:15px;font-stretch:125%}
+.team li:first-child .av{background:var(--red);color:#fff}
+.team b{display:block;font-weight:600;font-size:15.5px;line-height:1.25}
+.team small{display:block;color:var(--mute);font-size:13.5px;line-height:1.3}
+
+.ext{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px;max-width:560px}
+@media (max-width:480px){.ext{grid-template-columns:1fr}}
+.ext a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--soft);text-decoration:none;transition:background .25s,transform .25s}
+.ext a:hover{background:var(--navy);transform:translateY(-2px)}
+.ei{flex:none;width:44px;height:44px;border-radius:12px;background:var(--navy);display:grid;place-items:center;transition:background .25s}
+.ext a:hover .ei{background:var(--red)}
+.ei svg{width:22px;height:22px;fill:none;stroke:var(--blue);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ext a:hover .ei svg{stroke:#fff}
+.et{flex:1;font-weight:600;font-size:14.5px;white-space:nowrap;line-height:1.3;color:var(--ink);transition:color .25s}
+.et small{display:block;font-weight:500;font-size:12.5px;color:var(--mute);letter-spacing:.02em;transition:color .25s}
+.ext a:hover .et{color:#fff}.ext a:hover .et small{color:#9fb0c6}
+.ar{flex:none;width:18px;height:18px;fill:none;stroke:var(--mute);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s,transform .25s}
+.ext a:hover .ar{stroke:var(--blue);transform:translate(2px,-2px)}
+
+/* contact */
+#contacto{background:var(--navy);color:#fff;text-align:center}
+#contacto h2{font-size:clamp(40px,6.6vw,84px)}
+#contacto p{color:#c9d4e3;max-width:48ch;margin:20px auto 0}
+#contacto .cta{justify-content:center;margin-top:36px}
+.mail{display:inline-block;margin-top:26px;color:#c9d4e3;font-size:15px}
+.mail a{color:#fff}
+footer{background:#08111d;color:#8a97a8;font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding-top:26px;padding-bottom:26px}
+footer a{color:#c9d4e3;text-decoration:none}
+footer a:hover{color:#fff}
+
+/* whatsapp float */
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:transform .2s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+/* viewer */
+.lb{position:fixed;inset:0;z-index:60;background:rgb(8,14,24);display:none;flex-direction:column;color:#fff}
+.lb.on{display:flex}
+.lb .top{position:relative;display:flex;align-items:center;justify-content:center;min-height:64px;padding:10px 170px;flex:none}
+.lb .ttl{text-align:center}
+.lb .ctl{position:absolute;right:max(3vw,14px);top:50%;transform:translateY(-50%)}
+@media (max-width:640px){.lb .top{justify-content:flex-start;padding:10px 160px 10px 14px}.lb .ttl{text-align:left}}
+.lb .ttl{font-size:15px;line-height:1.35}
+.lb .ttl b{display:block;font-weight:600}
+.lb .ttl span{color:#9aa7b8;font-size:13px}
+.lb .ctl{display:flex;gap:6px;flex:none}
+.ib{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid #2b3a50;color:#fff;transition:background .2s}
+.ib:hover{background:#1b2a40}
+.ib:focus-visible{outline:2px solid var(--red)}
+.ib svg{width:20px;height:20px}
+.stage{flex:1;display:flex;align-items:center;justify-content:center;padding:0 max(3vw,12px);min-height:0}
+.stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px;opacity:0;transition:opacity .35s}
+.stage img.ok{opacity:1}
+.lb .info{flex:none;padding:14px max(3vw,14px) 22px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.lb .info p{margin:0;max-width:70ch;color:#c9d4e3;font-size:15px}
+.lb .info a{color:var(--blue)}
+.lb .cnt{color:#8a97a8;font-size:13px;flex:none}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar"><div class="wrap">
+  <a class="logo" href="#top" aria-label="expres.ar, inicio"><img src="img/logo.svg" alt="expres.ar" width="132" height="27"><small>estudio de comunicación</small></a>
+  <nav class="nav" aria-label="Secciones">
+    <a class="opt" href="#servicios">Servicios</a>
+    <a href="#trabajos">Trabajos</a>
+    <a class="opt" href="#nosotros">Nosotros</a>
+    <a class="pill" href="#contacto">Hablemos</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div class="htx">
+    <p class="eyebrow">Comunicación visual, textual y humana</p>
+    <h1>Encendemos ideas<b>.</b></h1>
+    <p class="lead">Somos un estudio de comunicación integral para empresas, instituciones y emprendedores. Trabajamos con la imagen y la palabra, con más de 30 años de experiencia internacional. La tecnología es nuestra herramienta; el criterio, la línea y los conceptos son humanos.</p>
+    <div class="cta">
+      <a class="btn red" href="#trabajos">Ver trabajos</a>
+      <a class="btn ghost" href="https://wa.me/5492324646373?text=Hola%2C%20les%20escribo%20desde%20la%20web%20de%20expres.ar" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+    </div>
+  </div>
+  <figure class="hfig" id="hfig"><img class="on" src="img/mural-final.webp" alt="Mural geométrico en grises y rojo en la planta baja de un edificio de Almagro" style="object-position:56% 50%"><button class="hcap" id="hcap" type="button">Mural para B+N Arquitectos · Almagro, 2024</button></figure>
+</div></div>
+
+<section id="servicios" aria-labelledby="t-svc"><div class="wrap">
+  <div class="head"><h2 id="t-svc">Qué hacemos<span class="dot">.</span></h2><p>De la estrategia a la última pieza: pensamos el mensaje, lo diseñamos y lo hacemos circular.</p></div>
+  <div class="svc">
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Comunicación</h3><p>Prensa y comunicación, estrategias de comunicación interna y externa, gacetillas, campañas publicitarias y guiones de video.</p></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="9" cy="10" r="1.3"/><circle cx="14" cy="8.5" r="1.3"/><circle cx="15.5" cy="13" r="1.3"/><path d="M11 16.5a2 2 0 0 0 2 2"/></svg></div><h3>Imagen</h3><p>Identidad visual, piezas gráficas, flyers y mockups; ilustración en distintos estilos para libros, revistas, webs, gráfica ambiental y murales.</p></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M3 8h18"/></svg></div><h3>Web</h3><p>Sitios para instituciones, negocios, empresas y artistas: diseño a medida, alojamiento, actualización de contenidos y posicionamiento SEO.</p></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M9 8.5l2 2 4-4"/></svg></div><h3>Redes</h3><p>Creación y gestión de cuentas en Instagram, Facebook, LinkedIn y X, con contenido propio y perfiles sincronizados y autoadministrables.</p></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Infografía</h3><p>Infografías y visualización de datos para medios, informes y presentaciones: información compleja convertida en imágenes claras.</p></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div><h3>Inteligencia artificial</h3><p>Asistentes y herramientas a medida para instituciones y empresas: atención automatizada, bases de conocimiento y procesos con IA.</p></article>
+  </div>
+</div></section>
+
+<section id="taller" aria-labelledby="t-taller" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2 id="t-taller">De cerca<span class="dot">.</span></h2><p>Piezas, charlas y días de trabajo que también cuentan quiénes somos.</p></div>
+  <div class="mosaic">
+    <button class="tile" data-k="0" aria-label="Diseño editorial: Revista EsteOeste"><img src="img/taller-esteoeste-t.webp" alt="" loading="lazy" width="800" height="800"><span><b>Diseño editorial</b>Revista EsteOeste</span></button>
+    <button class="tile" data-k="1" aria-label="Charlas y capacitaciones: Comunicación y periodismo visual"><img src="img/taller-charla-t.webp" alt="" loading="lazy" width="800" height="800"><span><b>Charlas y capacitaciones</b>Comunicación y periodismo visual</span></button>
+    <button class="tile" data-k="2" aria-label="Ilustración aplicada: Personajes para productos"><img src="img/taller-taza-t.webp" alt="" loading="lazy" width="800" height="800"><span><b>Ilustración aplicada</b>Personajes para productos</span></button>
+    <button class="tile" data-k="3" aria-label="Identidad visual: Estudio Dos Mates"><img src="img/taller-dosmates-t.webp" alt="" loading="lazy" width="800" height="800"><span><b>Identidad visual</b>Estudio Dos Mates</span></button>
+    <button class="tile" data-k="4" aria-label="Ilustración editorial: Violencia contra la mujer en las redes"><img src="img/taller-ilustracion-t.webp" alt="" loading="lazy" width="800" height="800"><span><b>Ilustración editorial</b>Violencia contra la mujer en las redes</span></button>
+    <button class="tile" data-k="5" aria-label="Trabajo en equipo: El estudio en acción"><img src="img/taller-equipo-t.webp" alt="" loading="lazy" width="800" height="800"><span><b>Trabajo en equipo</b>El estudio en acción</span></button>
+  </div>
+</div></section>
+
+<section id="trabajos" aria-labelledby="t-work"><div class="wrap">
+  <div class="head"><h2 id="t-work">Trabajos<span class="dot">.</span></h2><p>Algunos proyectos recientes. Tocá cada uno para ver más imágenes.</p></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="clientes" aria-labelledby="t-cli"><div class="wrap">
+  <div class="head"><h2 id="t-cli">Con quiénes trabajamos<span class="dot">.</span></h2><p>A lo largo de 30 años acompañamos, entre otras, a estas marcas y medios.</p></div>
+  <ul class="logos">
+    <li><img src="img/logos/clarin.webp" alt="Clarín" style="width:95.8%" loading="lazy"></li>
+    <li><img class="dk" src="img/logos/la-nacion.webp" alt="La Nación" style="width:100.0%" loading="lazy"></li>
+    <li><img src="img/logos/el-pais.webp" alt="El País" style="width:98.4%" loading="lazy"></li>
+    <li><img src="img/logos/el-mundo.webp" alt="El Mundo" style="width:100.0%" loading="lazy"></li>
+    <li><img src="img/logos/le-monde.webp" alt="Le Monde" style="width:100.0%" loading="lazy"></li>
+    <li><img src="img/logos/forbes.webp" alt="Forbes" style="width:92.4%" loading="lazy"></li>
+    <li><img src="img/logos/gq.webp" alt="GQ" style="width:65.1%" loading="lazy"></li>
+    <li><img src="img/logos/usa-weekend.webp" alt="USA Weekend" style="width:76.5%" loading="lazy"></li>
+    <li><img src="img/logos/axel-springer.webp" alt="Axel Springer" style="width:100.0%" loading="lazy"></li>
+    <li><img src="img/logos/muy.webp" alt="Diario Muy" style="width:54.6%" loading="lazy"></li>
+    <li><img src="img/logos/ajb.svg" alt="AJB Mercedes" style="width:49.7%" loading="lazy"></li>
+    <li><img src="img/logos/cinco-dias.webp" alt="Cinco Días" style="width:100.0%" loading="lazy"></li>
+    <li><img src="img/logos/microsoft.webp" alt="Microsoft" style="width:100.0%" loading="lazy"></li>
+    <li><img src="img/logos/quo.webp" alt="Quo" style="width:74.4%" loading="lazy"></li>
+    <li><img class="dk" src="img/logos/el-diario.webp" alt="El Diario de la República" style="width:100.0%" loading="lazy"></li>
+    <li><img src="img/logos/mcgraw-hill.webp" alt="McGraw Hill" style="width:49.7%" loading="lazy"></li>
+    <li><img src="img/logos/umbralia.webp" alt="Umbralia" style="width:100.0%" loading="lazy"></li>
+    <li><img src="img/logos/rematesclick.webp" alt="RematesClick" style="width:72.4%" loading="lazy"></li>
+    <li><img class="dk" src="img/logos/good-cream.webp" alt="Good Cream" style="width:73.1%" loading="lazy"></li>
+    <li><img src="img/logos/dos-mates.webp" alt="Estudio Dos Mates" style="width:55.0%" loading="lazy"></li>
+    <li><img src="img/logos/colegio-abogados.webp" alt="Colegio de Abogados de Mercedes" style="width:49.6%" loading="lazy"></li>
+  </ul>
+</div></section>
+
+<section id="nosotros" aria-labelledby="t-team" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2 id="t-team">Quiénes somos<span class="dot">.</span></h2></div>
+  <div class="cols">
+    <div class="txt">
+      <p>expres.ar es un estudio de comunicación visual y textual fundado por Pablo Blasberg, ilustrador, diseñador y consultor creativo, que desarrolló conceptos para editoriales, agencias de publicidad y empresas periodísticas de España y Argentina.</p>
+      <p>Pablo fue Jefe de Infografía de la Agencia Nacional de Noticias Télam y publicó en Clarín, La Nación, El País, El Mundo y Forbes. Hoy coordina un equipo de profesionales que suman diseño, programación, fotografía, prensa y contenidos.</p>
+      <div class="ext">
+        <a href="https://www.blasberg.com" target="_blank" rel="noopener"><span class="ei"><svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span><span class="et"><small>Ilustración</small>www.blasberg.com</span><svg class="ar" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        <a href="https://www.blasberg.art" target="_blank" rel="noopener"><span class="ei"><svg viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2.2a1.8 1.8 0 0 0-1.3 3.1A1.8 1.8 0 0 1 12 22z"/><circle cx="7.5" cy="10.5" r="1.2"/><circle cx="11" cy="6.8" r="1.2"/><circle cx="15.8" cy="8" r="1.2"/></svg></span><span class="et"><small>Obra plástica</small>www.blasberg.art</span><svg class="ar" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+    </div>
+    <ul class="team">
+      <li><span class="av">PB</span><div><b>Pablo Blasberg</b><small>Fundador y director creativo</small></div></li>
+      <li><span class="av">NH</span><div><b>Néstor Herszbaum</b><small>Programación, WordPress y PHP</small></div></li>
+      <li><span class="av">JE</span><div><b>Juan Elissetche</b><small>Diseño gráfico</small></div></li>
+      <li><span class="av">MG</span><div><b>Magui Giménez</b><small>Fotografía y video</small></div></li>
+      <li><span class="av">JE</span><div><b>Juan Escobar</b><small>Infografía, redacción y corrección</small></div></li>
+      <li><span class="av">FL</span><div><b>Federico Lifschitz</b><small>Prensa, comunicación y redes</small></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="contacto" aria-labelledby="t-con"><div class="wrap">
+  <p class="eyebrow">Contacto</p>
+  <h2 id="t-con">Hablemos<span class="dot">.</span></h2>
+  <p>¿Tenés un proyecto, una consulta o una idea a medio desarrollar? Escribinos y te respondemos al toque.</p>
+  <div class="cta">
+    <a class="btn red" href="https://wa.me/5492324646373?text=Hola%2C%20les%20escribo%20desde%20la%20web%20de%20expres.ar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-5-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>WhatsApp 2324 646373</a>
+    <a class="btn ghost" href="mailto:pablo@expres.ar">pablo@expres.ar</a>
+  </div>
+  <p class="mail">Mercedes y Ciudad de Buenos Aires · Argentina</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© expres.ar · estudio de comunicación</span>
+  <span><a href="https://www.blasberg.com">www.blasberg.com</a> &nbsp;·&nbsp; <a href="https://www.blasberg.art">www.blasberg.art</a></span>
+</div></footer>
+
+<a class="wa" href="https://wa.me/5492324646373?text=Hola%2C%20les%20escribo%20desde%20la%20web%20de%20expres.ar" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-5-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galería del proyecto">
+  <div class="top">
+    <div class="ttl" id="lbt"></div>
+    <div class="ctl">
+      <button class="ib" id="prev" aria-label="Imagen anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="ib" id="next" aria-label="Imagen siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button class="ib" id="close" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="stage" id="stage"><img id="lbi" alt=""></div>
+  <div class="info"><p id="lbd"></p><span class="cnt" id="cnt"></span></div>
+</div>
+
+<script>
+const WORKS=[
+ {t:"Asistente AMM",tag:"Inteligencia artificial · 2026",c:"Asociación Médica de Mercedes",wide:1,
+  lead:"Una plataforma de inteligencia artificial, hoy en producción, que usan unos 140 médicos de la región: dictado por voz convertido en informe estructurado, consultor clínico, indicaciones al paciente, interpretación de laboratorio, cartas de derivación y comunicación con pacientes.",
+  d:"Concebida, diseñada y desarrollada por el estudio sobre arquitectura serverless (Vercel), con modelos de lenguaje y transcripción de audio. Acceso privado para los asociados, con un modelo de servicio recurrente. Una muestra de lo que la IA puede hacer por una institución cuando se diseña a medida.",
+  imgs:[["amm","Las seis herramientas del asistente"]]},
+ {t:"Mural de gran formato en Almagro",tag:"Mural · 2024",c:"Diseño y pintura de un mural geométrico para B+N Arquitectos",
+  d:"Para un edificio de 71 departamentos en Boedo e Hipólito Yrigoyen. El desafío: integrar al diseño una puerta de cámara eléctrica y dos rejillas que rompían la fachada. Boceto a mano, vector en Illustrator, fotomontaje sobre la obra y pintura en dos días con acrílicos para exterior.",
+  imgs:[["mural-final","El mural terminado"],["mural-proceso","Proceso: boceto, vector, superposición con puertas y ventanas, arte final"],["mural-obra","Fotomontaje del diseño sobre la pared, en plena obra"],["mural-pintura","Pintura en el lugar"]]},
+ {t:"Identidad y comunicación para AJB Mercedes",tag:"Identidad visual · Redes · 2025",c:"Asociación Judicial Bonaerense, Departamental Mercedes",
+  d:"Rediseño completo de la identidad del gremio, con un logo actualizado y una paleta centrada en el azul, aplicada a cartelería, remeras, banderas, gazebos y su campo de deportes. Además, diseño y gestión de redes y un plan de comunicación para portales, redes y diarios de la región.",
+  imgs:[["ajb-redes","Redes sociales con la nueva identidad"],["ajb-taza","Aplicación de la marca"]]},
+ {t:"Colegio de Abogados de Mercedes",tag:"Web · Identidad · Prensa · 2023 – hoy",c:"Comunicación institucional integral: sitio web, imagen y prensa",
+  d:"Comunicación integral de la institución: nueva identidad visual, rediseño del sitio en WordPress y Divi, prensa y redes. La cuenta de Instagram, creada desde cero, llegó a 6.500 seguidores, más de tres veces y media su matrícula de 1.800 abogados. <a href=\"https://www.camercedes.com\" target=\"_blank\" rel=\"noopener\">www.camercedes.com</a>",
+  imgs:[["cadjm-cartel","Identidad visual aplicada en cartelería"],["cadjm-instagram","Instagram del Colegio, creado desde cero"],["cadjm-noticias","Sitio web: sección Noticias"]]},
+ {t:"Ilustración editorial para Forbes",tag:"Ilustración editorial · 2022 – 2023",c:"Forbes Argentina y Forbes Uruguay",wide:1,thumb:"forbes-t",
+  lead:"Aperturas a doble página para las secciones especiales de Forbes: innovación, seguros, sostenibilidad, finanzas y educación ejecutiva. Ideas abstractas convertidas en imágenes que se entienden a primera vista.",
+  d:"Cada ilustración parte de la nota: leer, encontrar la metáfora justa y resolverla con personajes, color y textura, a la medida de la diagramación de la revista.",
+  imgs:[["forbes-innovacion","La receta de las empresas que lideran la transformación · Forbes Argentina, enero 2022"],["forbes-bonos","Camino sin retorno · Forbes Uruguay, diciembre 2022"],["forbes-seguros","Un escudo para gerentes y profesionales · Forbes Uruguay, febrero 2023"],["forbes-consumo","Cómo adaptarse a la demanda social · Forbes Argentina, abril 2023"],["forbes-circular","Cómo encontrar recursos en los residuos · Forbes Argentina, abril 2023"],["forbes-reskilling","Reskilling, la herramienta necesaria · Forbes Argentina, agosto 2023"]]},
+ {t:"Sitio web de Luis Cerávolo",tag:"Web · 2026",c:"Trayectoria, discografía y videos de un baterista con seis décadas en escena",
+  d:"Diseño y desarrollo del sitio del baterista de Astor Piazzolla y Luis Alberto Spinetta: biografía, discografía, prensa, videos y agenda, en una estética oscura y tipográfica. <a href=\"https://www.luisceravolo.com\" target=\"_blank\" rel=\"noopener\">www.luisceravolo.com</a>",
+  imgs:[["ceravolo-portada","Portada del sitio"],["ceravolo-videos","Sección Watch"],["ceravolo-videos2","Videos por proyecto"]]},
+ {t:"Sitio web para el portal Umbralia",tag:"Web · 2024",c:"Noticias políticas y gremiales, con un diseño editorial claro y legible",
+  d:"Un sitio sobrio para un medio de análisis político y gremial, con una zona privada donde cada suscriptor lee y descarga los informes en PDF con su propio usuario. Diseño minimalista y arquitectura de la información trabajada con el equipo del cliente. <a href=\"https://umbralia.com.ar\" target=\"_blank\" rel=\"noopener\">umbralia.com.ar</a>",
+  imgs:[["umbralia-portada","Identidad de Umbralia"],["umbralia-mockup","Presentación del proyecto"]]},
+ {t:"Música para el Alma en el Teatro del Globo",tag:"Ilustración · Redes · 2024",c:"Ilustración y gráficas del concierto, adaptadas a web y redes sociales",
+  d:"Piezas para la organización que lleva conciertos a hospitales, hogares de ancianos y otras instituciones: ilustración y diseño para el feed y las historias de Instagram, Facebook y la web, con la información del concierto clara y atractiva.",
+  imgs:[["mpa","Piezas para la web y las redes"]]},
+ {t:"Infografías",tag:"Periodismo visual",c:"Para diarios, agencias y medios digitales",wide:1,thumb:"info-t",
+  lead:"Datos, ciencia y salud contados con dibujo, jerarquía y pocas palabras. La infografía es una especialidad de la casa: más de 30 años haciéndola para medios de Argentina, España y Estados Unidos.",
+  d:"Deshielo en la Antártida, compras en línea, consumo eficiente, la misión InSight en Marte, los chicos y las pantallas, y obesidad. Cada pieza parte de una fuente verificada y busca que el lector entienda a primera vista lo que un texto largo tardaría en explicar.",
+  imgs:[["info-deshielo","Deshielo en la Antártida"],["info-insight","Misión InSight"],["info-obesidad","Obesidad · Télam"],["info-compras","Compras en línea"],["info-consumo","Consumo eficiente"],["info-pantallas","Los chicos y las pantallas"]]}
+];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const grid=document.getElementById('grid');
+grid.innerHTML=WORKS.map((w,i)=>`<button class="work${w.wide?" wide":""}" data-i="${i}" aria-label="${esc(w.t)}: ver imágenes"><div class="th"><img src="img/${w.thumb||w.imgs[0][0]+"-t"}.webp" alt="" loading="lazy" width="960" height="640">${w.imgs.length>1?`<span class="n">${w.imgs.length} imágenes</span>`:''}</div><div class="tx"><span class="tag">${esc(w.tag)}</span><h3>${esc(w.t)}</h3><p>${esc(w.c)}</p>${w.lead?`<p class="lead2">${esc(w.lead)}</p><span class="more">Ver el proyecto →</span>`:""}</div></button>`).join('');
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt'),lbd=document.getElementById('lbd'),cnt=document.getElementById('cnt');
+let W=null,k=0,last=null;
+grid.onclick=e=>{const b=e.target.closest('.work');if(!b)return;W=WORKS[+b.dataset.i];k=0;last=b;show();lb.classList.add('on');document.body.style.overflow='hidden';document.getElementById('close').focus()};
+function show(){const [f,cap]=W.imgs[k];lbi.classList.remove('ok');lbi.onload=()=>lbi.classList.add('ok');lbi.src='img/'+f+'.webp';lbi.alt=cap;
+  lbt.innerHTML='<b>'+esc(W.t)+'</b><span>'+esc(W.tag)+' · '+esc(cap)+'</span>';lbd.innerHTML=W.d;cnt.textContent=W.imgs.length>1?(k+1)+' / '+W.imgs.length:'';
+  const one=W.imgs.length<2;document.getElementById('prev').style.visibility=one?'hidden':'';document.getElementById('next').style.visibility=one?'hidden':''}
+function step(d){if(W.imgs.length<2)return;k=(k+d+W.imgs.length)%W.imgs.length;show()}
+function closeLb(){lb.classList.remove('on');document.body.style.overflow='';lbi.src='';if(last)last.focus()}
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);document.getElementById('close').onclick=closeLb;
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+const st=document.getElementById('stage');let sx=null;st.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+st.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60)step(dx<0?1:-1);sx=null},{passive:true});
+st.addEventListener('click',e=>{if(e.target===st)closeLb()});
+
+
+const TALLER={t:"De cerca",tag:"El estudio",d:"",imgs:[["taller-esteoeste", "Diseño editorial · Revista EsteOeste"], ["taller-charla", "Charlas y capacitaciones · Comunicación y periodismo visual"], ["taller-taza", "Ilustración aplicada · Personajes para productos"], ["taller-dosmates", "Identidad visual · Estudio Dos Mates"], ["taller-ilustracion", "Ilustración editorial · Violencia contra la mujer en las redes"], ["taller-equipo", "Trabajo en equipo · El estudio en acción"]]};
+document.querySelector('.mosaic').onclick=e=>{const b=e.target.closest('.tile');if(!b)return;W=TALLER;k=+b.dataset.k;last=b;show();lb.classList.add('on');document.body.style.overflow='hidden';document.getElementById('close').focus()};
+// hero: slow crossfade between projects
+const SLIDES=[
+ {f:"mural-final",p:"56% 50%",c:"Mural para B+N Arquitectos · Almagro, 2024",w:1,a:"Mural geométrico en grises y rojo en la planta baja de un edificio de Almagro"},
+ {f:"cadjm-cartel",p:"75% 50%",c:"Identidad visual · Colegio de Abogados de Mercedes",w:3,a:"Cartel con el logo del Colegio de Abogados de Mercedes"},
+ {f:"mpa",p:"50% 50%",c:"Piezas para Música para el Alma · 2024",w:6,a:"Piezas gráficas del concierto Música para el Alma en notebook y celular"},
+ {f:"umbralia-portada",p:"42% 50%",c:"Identidad y sitio web · Umbralia",w:5,a:"Diario con el logo de Umbralia sobre un escritorio"},
+ {f:"ajb-redes",p:"21% 50%",c:"Redes sociales · AJB Mercedes, 2025",w:2,a:"Instagram de AJB Mercedes en celular y notebook"}
+];
+const hf=document.getElementById('hfig'),hcap=document.getElementById('hcap');
+SLIDES.slice(1).forEach(s=>{const im=new Image();im.alt=s.a;im.style.objectPosition=s.p;im.loading="lazy";im.decoding="async";im.dataset.src='img/'+s.f+'.webp';hf.insertBefore(im,hcap)});
+const himgs=[...hf.querySelectorAll('img')];let hi=0,hpause=false,htimer=null;
+hcap.onclick=()=>{grid.querySelector('.work[data-i="'+SLIDES[hi].w+'"]').click()};
+function hnext(){const n=(hi+1)%SLIDES.length,im=himgs[n];if(!im.src&&im.dataset.src)im.src=im.dataset.src;
+  const go=()=>{himgs[hi].classList.remove('on');im.classList.add('on');hcap.style.opacity=0;setTimeout(()=>{hcap.textContent=SLIDES[n].c;hcap.style.opacity=1},500);hi=n};
+  im.complete&&im.naturalWidth?go():im.onload=go}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  himgs.slice(1).forEach(im=>{setTimeout(()=>{if(!im.src)im.src=im.dataset.src},2500)});
+  htimer=setInterval(()=>{if(!hpause&&!document.hidden)hnext()},6000);
+  hf.addEventListener('mouseenter',()=>hpause=true);hf.addEventListener('mouseleave',()=>hpause=false);
+}
+const bar=document.getElementById('bar');const onS=()=>bar.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+</script>
+</body>
+</html>
