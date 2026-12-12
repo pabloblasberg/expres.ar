@@ -48,7 +48,7 @@ h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:125%;letter-spaci
 .eyebrow{font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#ff8c38;margin:0 0 18px}
 .hero .htx{container-type:inline-size}
 .hero h1{font-weight:800;font-size:clamp(32px,10cqw,96px);line-height:.95;margin:0}
-.hero h1 b{color:var(--blue);font-weight:800}
+.hero h1 b{color:var(--blue);font-weight:800;background:var(--blue)}
 .hero p.lead{max-width:52ch;margin:26px 0 0;font-size:clamp(17px,1.5vw,19px);color:#c9d4e3}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:99px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s,background .2s,color .2s}
@@ -73,7 +73,9 @@ section{padding:clamp(64px,9vw,120px) 0}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 40px;margin-bottom:clamp(28px,4vw,48px)}
 h2{font-weight:800;font-size:clamp(32px,4.6vw,56px);line-height:1;margin:0}
 .head p{margin:0;max-width:46ch;color:var(--mute)}
-.dot{color:var(--red)}
+.dot{color:var(--red);background:var(--red)}
+/* round title dots: the font's period is square, so draw a circle sitting on the baseline */
+.hero h1 b,.dot{display:inline-block;width:.2em;height:.2em;border-radius:50%;margin-left:.07em;overflow:hidden;color:transparent;line-height:1;vertical-align:baseline}
 
 /* services */
 .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
